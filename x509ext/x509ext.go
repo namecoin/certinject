@@ -28,7 +28,7 @@ func buildExtension(template *x509.Certificate, oid []int) ([]byte, error) {
 	template.SerialNumber = big.NewInt(1)
 	template.Subject = pkix.Name{
 		CommonName:   "Dummy from x509ext",
-		SerialNumber: "Namecoin TLS Certificate",
+		SerialNumber: "Namecoin X.509 Certificate",
 	}
 
 	priv, err := ecdsa.GenerateKey(elliptic.P256(), rand.Reader)
